@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloviz — Destek / Support</title>
+<style>
+  :root {
+    --navy: #0a1628; --navy2: #0e2240; --gold: #d9ac47; --gold-l: #f6dd8f; --cream: #f4ecd8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: radial-gradient(ellipse at 50% 20%, var(--navy2), var(--navy) 70%);
+    color: var(--cream); min-height: 100vh; line-height: 1.7;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 {
+    font-size: 2.6rem; letter-spacing: 0.35em; color: var(--gold);
+    text-shadow: 0 2px 12px rgba(217,172,71,.35); margin-bottom: 6px;
+  }
+  .sub { color: var(--gold-l); font-style: italic; opacity: .85; }
+  .divider { display:flex; align-items:center; gap:12px; margin: 28px 0; }
+  .divider::before, .divider::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+  .diamond { width:10px; height:10px; background: var(--gold); transform: rotate(45deg); }
+  .lang-nav { text-align:center; margin-bottom: 32px; }
+  .lang-nav a {
+    color: var(--gold-l); text-decoration: none; border: 1px solid var(--gold);
+    padding: 6px 18px; border-radius: 20px; margin: 0 6px; font-size: .95rem;
+  }
+  .lang-nav a:hover { background: rgba(217,172,71,.15); }
+  section { margin-bottom: 48px; }
+  h2 { color: var(--gold); font-size: 1.5rem; margin-bottom: 16px; letter-spacing: .05em; }
+  h3 { color: var(--gold-l); font-size: 1.1rem; margin: 20px 0 8px; }
+  p, li { color: #e8e2d2; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .card {
+    background: rgba(255,255,255,.04); border: 1px solid rgba(217,172,71,.35);
+    border-radius: 14px; padding: 24px 28px; margin-bottom: 20px;
+  }
+  a.mail { color: var(--gold-l); }
+  footer { text-align:center; margin-top: 60px; font-size: .85rem; opacity: .6; }
+  .btn-privacy {
+    display:inline-block; margin-top:10px; color: var(--navy); background: linear-gradient(180deg, var(--gold-l), var(--gold));
+    padding: 10px 26px; border-radius: 24px; text-decoration: none; font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>CLOVIZ</h1>
+    <p class="sub">Gizemli Kabo Kart Oyunu · The Mysterious Kabo Card Game</p>
+    <div class="divider"><span class="diamond"></span></div>
+    <nav class="lang-nav">
+      <a href="#tr">🇹🇷 Türkçe</a>
+      <a href="#en">🇬🇧 English</a>
+      <a href="privacy.html">Gizlilik / Privacy</a>
+    </nav>
+  </header>
+
+  <!-- ================= TÜRKÇE ================= -->
+  <section id="tr">
+    <h2>Destek</h2>
+    <div class="card">
+      <h3>📧 Bize Ulaşın</h3>
+      <p>Soru, öneri veya hata bildirimi için e-posta gönderin:</p>
+      <p><a class="mail" href="mailto:burakfevzikar@hotmail.com">burakfevzikar@hotmail.com</a></p>
+      <p style="margin-top:8px; font-size:.9rem; opacity:.8;">Genellikle 2 iş günü içinde yanıtlıyoruz.</p>
+    </div>
+
+    <div class="card">
+      <h3>❓ Sık Sorulan Sorular</h3>
+      <p><strong>Cloviz nasıl oynanır?</strong><br>
+      Uygulama içindeki ana menüden "Nasıl Oynanır?" bölümüne girin — 9 adımlık etkileşimli rehber oyunu dakikalar içinde öğretir.</p>
+      <p style="margin-top:12px;"><strong>Oyun internetsiz çalışır mı?</strong><br>
+      Evet! Bot'a karşı tek oyunculu mod tamamen çevrimdışı çalışır. Yalnızca çevrimiçi çok oyunculu mod internet bağlantısı gerektirir.</p>
+      <p style="margin-top:12px;"><strong>Hesap oluşturmam gerekiyor mu?</strong><br>
+      Hayır. Cloviz hesap, kayıt veya giriş gerektirmez.</p>
+      <p style="margin-top:12px;"><strong>Verilerimi nasıl silebilirim?</strong><br>
+      Uygulamayı silmek, cihazınızda saklanan tüm verileri (ayarlar, takma ad) kaldırır. Çevrimiçi oda verileri geçicidir ve oyun sonunda silinir. Ayrıntılar için <a class="mail" href="privacy.html">Gizlilik Politikası</a>'na bakın.</p>
+    </div>
+    <a class="btn-privacy" href="privacy.html">Gizlilik Politikası →</a>
+  </section>
+
+  <div class="divider"><span class="diamond"></span></div>
+
+  <!-- ================= ENGLISH ================= -->
+  <section id="en">
+    <h2>Support</h2>
+    <div class="card">
+      <h3>📧 Contact Us</h3>
+      <p>For questions, suggestions or bug reports, email us at:</p>
+      <p><a class="mail" href="mailto:burakfevzikar@hotmail.com">burakfevzikar@hotmail.com</a></p>
+      <p style="margin-top:8px; font-size:.9rem; opacity:.8;">We usually respond within 2 business days.</p>
+    </div>
+
+    <div class="card">
+      <h3>❓ Frequently Asked Questions</h3>
+      <p><strong>How do I play Cloviz?</strong><br>
+      Open "How to Play?" from the main menu — a 9-step interactive guide teaches the game in minutes.</p>
+      <p style="margin-top:12px;"><strong>Does the game work offline?</strong><br>
+      Yes! Single-player mode against bots works fully offline. Only the online multiplayer mode requires an internet connection.</p>
+      <p style="margin-top:12px;"><strong>Do I need an account?</strong><br>
+      No. Cloviz requires no account, registration or sign-in.</p>
+      <p style="margin-top:12px;"><strong>How can I delete my data?</strong><br>
+      Deleting the app removes all data stored on your device (settings, nickname). Online room data is transient and deleted when a game ends. See the <a class="mail" href="privacy.html">Privacy Policy</a> for details.</p>
+    </div>
+    <a class="btn-privacy" href="privacy.html">Privacy Policy →</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Burak Fevzi Kar · Cloviz</p>
+  </footer>
+</div>
+</body>
+</html>
